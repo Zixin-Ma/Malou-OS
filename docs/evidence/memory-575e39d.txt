@@ -1,0 +1,56 @@
+smp=1
+COW global, anonymous mmap, and kernel copyout PASS
+cow exit 0
+single 270 MiB mmap accepted
+anonymous maps 2 x 135 MiB, 6 offsets, remap zero PASS
+lazy exit 0
+EXT4 and unlinked tmpfs symlink descriptors PASS
+Shared first fault, remap alias and private COW PASS
+fork pages=4096 round=1 parent_ns=787000
+fork pages=4096 round=2 parent_ns=858000
+fork pages=4096 round=3 parent_ns=784800
+fork pages=4096 round=4 parent_ns=873600
+fork pages=4096 round=5 parent_ns=764800
+COW parent and child isolation PASS
+VMA advice, fork inheritance, locking and data preservation PASS
+policy exit 0
+Supplementary groups, access checks and capability transitions PASS
+credentials exit 0
+
+smp=2
+COW global, anonymous mmap, and kernel copyout PASS
+cow exit 0
+single 270 MiB mmap accepted
+anonymous maps 2 x 135 MiB, 6 offsets, remap zero PASS
+lazy exit 0
+EXT4 and unlinked tmpfs symlink descriptors PASS
+Shared first fault, remap alias and private COW PASS
+fork pages=4096 round=1 parent_ns=910400
+fork pages=4096 round=2 parent_ns=863100
+fork pages=4096 round=3 parent_ns=767600
+fork pages=4096 round=4 parent_ns=734600
+fork pages=4096 round=5 parent_ns=695900
+COW parent and child isolation PASS
+VMA advice, fork inheritance, locking and data preservation PASS
+policy exit 0
+Supplementary groups, access checks and capability transitions PASS
+credentials exit 0
+
+smp=8
+COW global, anonymous mmap, and kernel copyout PASS
+cow exit 0
+single 270 MiB mmap accepted
+anonymous maps 2 x 135 MiB, 6 offsets, remap zero PASS
+lazy exit 0
+EXT4 and unlinked tmpfs symlink descriptors PASS
+Shared first fault, remap alias and private COW PASS
+fork pages=4096 round=1 parent_ns=899000
+fork pages=4096 round=2 parent_ns=929100
+fork pages=4096 round=3 parent_ns=743000
+fork pages=4096 round=4 parent_ns=738900
+fork pages=4096 round=5 parent_ns=682600
+COW parent and child isolation PASS
+VMA advice, fork inheritance, locking and data preservation PASS
+policy exit 0
+Supplementary groups, access checks and capability transitions PASS
+credentials exit 0

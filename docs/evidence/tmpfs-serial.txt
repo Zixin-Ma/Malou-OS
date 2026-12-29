@@ -1,0 +1,10 @@
+[RV64 baseline-allocation-evidence.txt]
+trace-rv
+RUN LTP CASE mount03
+DIAG initial fd allocation failed; free=1
+
+[RV64 probe-rv/serial.log]
+DIAG inventory free=250942 mapped=0 tmpfs=0 ext4=713 file=713 anon/other=48 refs=761 dirty=0
+FAIL LTP CASE mount03 : 2
+RUN LTP CASE mount04
+DIAG inventory free=250942 mapped=0 tmpfs=0 ext4=713 file=713 anon/other=48 refs=761 dirty=0

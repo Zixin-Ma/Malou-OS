@@ -1,0 +1,18 @@
+smp=1
+COW global, anonymous mmap, and kernel copyout PASS
+cow exit 0
+single 270 MiB mmap errno=12
+anonymous maps 2 x 135 MiB, 6 offsets, remap zero PASS
+lazy exit 0
+smp=2
+COW global, anonymous mmap, and kernel copyout PASS
+cow exit 0
+single 270 MiB mmap errno=12
+anonymous maps 2 x 135 MiB, 6 offsets, remap zero PASS
+lazy exit 0
+smp=8
+COW global, anonymous mmap, and kernel copyout PASS
+cow exit 0
+single 270 MiB mmap errno=12
+anonymous maps 2 x 135 MiB, 6 offsets, remap zero PASS
+lazy exit 0

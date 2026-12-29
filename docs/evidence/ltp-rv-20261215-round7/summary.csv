@@ -1,0 +1,5 @@
+suite,libc,rows,before_raw,after_raw,improved,declined,before_124,after_124,recovered_124,new_124
+full,glibc,2840,8372,10393,238,0,56,40,19,3
+full,musl,2820,8322,10337,234,1,55,39,19,3
+ltp,glibc,2840,8372,10384,237,0,56,40,19,3
+ltp,musl,2820,8322,10319,234,2,54,39,19,4

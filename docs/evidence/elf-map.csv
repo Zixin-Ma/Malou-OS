@@ -1,0 +1,9 @@
+case,cache_calls,private_frames,loader_read_bytes,same_frame
+ext4_rx,2,0,0,1
+ext4_r,2,0,0,1
+offset,0,2,8192,0
+tail,0,2,4096,0
+writable,0,2,8192,0
+overlap,0,2,8192,0
+tmpfs,0,2,8192,0
+fallback,2,2,8192,0
